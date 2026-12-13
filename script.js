@@ -9,6 +9,7 @@
 const projects = [
   {
     title: "First Time Unreal Engine",
+    semester: 0,
     cat: "Game",
     text: { de: "Mein erstes Projekt in der Unreal Engine, entstanden als Schulprojekt.", en: "My first project in Unreal Engine, created as a school project." },
     tags: { de: ["Unreal Engine", "Schulprojekt"], en: ["Unreal Engine", "School project"] },
@@ -16,52 +17,76 @@ const projects = [
   },
   {
     title: "Entry Project (HFU)",
+    semester: 1,
     cat: "Game",
     text: { de: "Mein Einstiegsprojekt an der Hochschule Furtwangen (HFU).", en: "My entry project at Furtwangen University (HFU)." },
     tags: { de: ["HFU", "Studium"], en: ["HFU", "Studies"] },
     view: "video", poster: "../images/image.png", gif: "", video: "../videos/Cat.mp4"
   },
   {
-    title: "Sound Project 2 (HFU)",
+    title: "Visual 2 Project (HFU)",
+    semester: 2,
+    cat: "Art",
+    text: { de: "Projekt zur visuellen Gestaltung (HFU).", en: "Project on visual design (HFU)." },
+    tags: { de: ["Kunst", "Design", "3D"], en: ["Art", "Design", "3D"] },
+    view: "model", poster: "../images/Visual2.webp", 
+    model: "../models/KnightFinal.glb",
+    poster: "../images/Knight_blender_1_HI.webp"
+  },
+  {
+    title: "Theory 2 Project (HFU)",
+    semester: 2,
+    cat: "Game",
+    text: { de: "Projekt immersiver physiologischer Wahrnehmung (HFU).", en: "Project on immersive physiological perception (HFU)." },
+    tags: { de: ["HFU", "Studium", "Game"], en: ["HFU", "Studies", "Game"] },
+    view: "video", poster: "../images/Theory2.webp", gif: "", video: "../videos/Cat.mp4"
+  },
+  {
+    title: "Sound 1 Project (HFU)",
+    semester: 2,
+    cat: "Audio",
+    text: { de: "Einfaches Projekt immersiver Audio-Visualer Wahrnehmung (HFU).", en: "Simple project on immersive audio-visual perception (HFU)." },
+    tags: { de: ["Sounddesign", "Unreal Engine"], en: ["Sound design", "Unreal Engine"] },
+    view: "video", poster: "../images/Sound1.webp", gif: "", video: "../videos/Cat.mp4"
+  },
+  {
+    title: "Project 2 (physical game) (HFU)",
+    semester: 2,
+    cat: "Game",
+    text: { de: "Projekt der erstellung eines physischen spiels (HFU).", en: "Project for creating a physical game (HFU)." },
+    tags: { de: ["HFU", "Studium", "Game"], en: ["HFU", "Studies", "Game"] },
+    view: "images", images: 
+    ["../images/Project_2/Project_2_1.webp",
+      "../images/Project_2/Project_2_2.webp",
+      "../images/Project_2/Project_2_3.webp",
+      "../images/Project_2/Project_2_4.webp",
+      "../images/Project_2/Project_2_5.webp"],
+      poster: "../images/Project_2/Project_2_1.webp"
+  },
+  {
+    title: "Sound 2 Project (HFU)",
+    semester: 3,
     cat: "Audio",
     text: { de: "Fortgeschrittenes Projekt in immersivem Game-Audio.", en: "Advanced project in immersive game audio." },
     tags: { de: ["Sounddesign", "Unreal Engine"], en: ["Sound design", "Unreal Engine"] },
     view: "video", poster: "../images/Sound2.1.webp", gif: "", video: "../videos/Cat.mp4"
   },
-  {
-    title: "Theory 2 Project (HFU)",
-    cat: "Game",
-    text: { de: "Projekt immersiver physiologischer Wahrnehmung (HFU).", en: "Project on immersive physiological perception (HFU)." },
-    tags: { de: ["HFU", "Studium"], en: ["HFU", "Studies"] },
-    view: "video", poster: "../images/Theory2.webp", gif: "", video: "../videos/Cat.mp4"
-  },
-{
-    title: "Sound Project 1 (HFU)",
-    cat: "Audio",
-    text: { de: "Einfaches Projekt immersiver Audio-Visualer Wahrnehmung (HFU).", en: "Simple project on immersive audio-visual perception (HFU)." },
-    tags: { de: ["Sounddesign", "Unreal Engine"], en: ["Sound design", "Unreal Engine"] },
-    view: "video", poster: "../images/Sound1.webp", gif: "", video: "../videos/Cat.mp4"
-},
-  {
-    title: "Project 2 (physical game) (HFU)",
-    cat: "Game",
-    text: { de: "Projekt der erstellung eines physischen spiels (HFU).", en: "Project for creating a physical game (HFU)." },
-    tags: { de: ["HFU", "Studium"], en: ["HFU", "Studies"] },
-    view: "images", images: ["../images/image.webp", "../images/image.webp", "../images/image.webp"]
-  },
-  {
-    title: "Visual 2 Project (HFU)",
+    {
+    title: "Visual 3 Project (HFU)",
+    semester: 3,
     cat: "Art",
-    text: { de: "Projekt zur visuellen Gestaltung (HFU).", en: "Project on visual design (HFU)." },
-    tags: { de: ["Kunst", "Design"], en: ["Art", "Design"] },
+    text: { de: "Projekt zur visuellen Gestaltung von Animationen (HFU).", en: "Project on visual design of animations (HFU)." },
+    tags: { de: ["Kunst", "Design", "3D"], en: ["Art", "Design", "3D"] },
     view: "model", poster: "../images/Visual2.webp", 
-    model: "../models/Map 1.glb"
+    model: "../models/KnightFinal.glb",
+    poster: "../images/Knight_blender_1_HI.webp"
   },
   {
-    title: "Project 3 Level (HFU)",
-    cat: "Art",
-    text: { de: "Projekt 3 Level (snippet) (HFU).", en: "Project 3 Level (snippet) (HFU)." },
-    tags: { de: ["Kunst", "Design"], en: ["Art", "Design"] },
+    title: "Project 3 (digital Game) (HFU)",
+    semester: 3,
+    cat: "Game",
+    text: { de: "Projekt die Entwicklung eines digitalen Spiels (HFU).", en: "Project on developing a digital game (HFU)." },
+    tags: { de: ["Kunst", "Design", "3D" , "Game"], en: ["Art", "Design", "3D", "Game"] },
     view: "model", poster: "../images/Visual2.webp", 
     model: "../models/Map 1.glb"
   }
@@ -89,6 +114,8 @@ const i18n = {
     sk5_h: "Programmiersprachen",
     sk5_p: "C# , Java, GDscript, C++ (grundlagen)",
     h_career: "Projekt timeline",
+    semester: n => n === 0 ? "Schule" : `${n}. Semester`,
+    institution: n => n === 0 ? "Schulprojekt" : "Studium, Hochschule Furtwangen (HFU)",
     t_time: "",
     t1_h: "Studium, Hochschule Furtwangen (HFU)",  t1_p: "Einstiegsprojekt und Sound Project (Grundlagen in immersivem Game-Audio).",
     t2_h: "Schule",  t2_p: "Erstes Projekt in der Unreal Engine.",
@@ -96,7 +123,7 @@ const i18n = {
     t4_h: "Studium, Hochschule Furtwangen (HFU)",  t4_p: "Sound 1 Project (Audio-Visuale Wahrnehmung).",
     t5_h: "Studium, Hochschule Furtwangen (HFU)",  t5_p: "Projekt 2 (Physisches Spiel).",
     h_contact: "Schreib mir.", contact_p: "Du hast eine Frage oder möchtest zusammenarbeiten? Ich freue mich auf deine Nachricht.",
-    all: "Alle", cats: { Art: "Kunstprojekte", Game: "Game Projekte", Audio: "Sound Projekte" },
+    all: "Alle", cats: { Art: "Kunst Projekte", Game: "Game Projekte", Audio: "Sound Projekte" },
     open: t => t + " öffnen", preview: t => "Vorschau " + t, close: "Schließen", filter: "Projekte filtern",
     langLabel: "Sprache wechseln", langBtn: "EN", themeLabel: "Farbschema wechseln"
   },
@@ -112,7 +139,10 @@ const i18n = {
     sk3_h: "Web", sk3_p: "HTML, CSS, JavaScript/TypeScript",
     sk4_h: "3D", sk4_p: "Blender, MaterialMaker",
     sk5_h: "coding languages", sk5_p: "C# , Java, GDscript, C++ (basics)",
-    h_career: "Project Timeline", t_time: "", 
+    h_career: "Project Timeline",
+    semester: n => n === 0 ? "School" : `Semester ${n}`,
+    institution: n => n === 0 ? "School project" : "Studies, Furtwangen University (HFU)",
+    t_time: "", 
     t1_h: "Studies, Furtwangen University (HFU)", t1_p: "Entry project.", 
     t2_h: "School", t2_p: "First project in Unreal Engine.",
 
@@ -173,36 +203,40 @@ function render() {
    Absätze mit \n\n trennen. Texte gerne durch eigene Details ersetzen. */
 const longText = {
   "First Time Unreal Engine": {
-    de: "Dieses Projekt war mein allererster Kontakt mit der Unreal Engine und entstand im Rahmen eines Schulprojekts. Ich habe dabei die Grundlagen des Editors kennengelernt: Level aufbauen, Assets platzieren, Beleuchtung setzen und erste Spielmechaniken umsetzen.\n\nDas Projekt war für mich der Startpunkt, aus dem mein Interesse an Game-Entwicklung entstanden ist. Es zeigt, wie ich mir die Engine selbstständig erarbeitet habe.",
-    en: "This project was my very first contact with Unreal Engine and was created as a school project. I learned the basics of the editor: building levels, placing assets, setting up lighting and implementing first gameplay mechanics.\n\nIt was the starting point of my interest in game development. It shows how I taught myself the engine."
+    de: "Team: 3 Personen. \n\nEngine: Unreal Engine (Blueprints) \n\nAsset Packs Benutzt\n\nDieses Projekt war mein allererster Kontakt mit der Unreal Engine und entstand im Rahmen eines Schulprojekts. Ich habe dabei die Grundlagen des Editors kennengelernt: Level aufbauen, Assets platzieren, Beleuchtung setzen und erste Spielmechaniken umsetzen.\n\nDas Projekt war für mich der Startpunkt, aus dem mein Interesse an Game-Entwicklung entstanden ist. Es zeigt, wie ich mir die Engine selbstständig erarbeitet habe.",
+    en: "Semester: 1\n\nTeam: 3 people \n\nEngine: Unreal Engine (Blueprints) \n\nAsset Packs Used\n\nThis project was my very first contact with Unreal Engine and was created as a school project. I learned the basics of the editor: building levels, placing assets, setting up lighting and implementing first gameplay mechanics.\n\nIt was the starting point of my interest in game development. It shows how I taught myself the engine."
   },
   "Entry Project (HFU)": {
-    de: "Mein Einstiegsprojekt an der Hochschule Furtwangen. Hier ging es darum, in einem kleinen Team den Ablauf eines Spiels zu durchlaufen: von der Idee über den Prototyp bis zur präsentierbaren Version.\n\nIch habe dabei Erfahrung mit Teamarbeit, Zeitplanung und dem Zusammenspiel von Design, Programmierung und Audio gesammelt.",
-    en: "My entry project at Furtwangen University. The goal was to go through the process of making a game in a small team: from the initial idea to a prototype and finally a presentable version.\n\nI gained experience in teamwork, planning and in how design, programming and audio work together."
-  },
-  "Sound Project 2 (HFU)": {
-    de: "Ein fortgeschrittenes Projekt zu immersivem Game-Audio. Im Mittelpunkt stand die Frage, wie Klang einen Raum glaubwürdig macht: Atmosphären, räumliche Positionierung, Reaktion auf das Spielgeschehen und die Mischung der einzelnen Ebenen.\n\nUmgesetzt wurde das Ganze in der Unreal Engine. Ziel war es, dass Spielende den Ton nicht nur hören, sondern die Welt durch ihn fühlen.",
-    en: "An advanced project on immersive game audio. The focus was on how sound makes a space believable: ambiences, spatial positioning, reacting to gameplay and mixing the individual layers.\n\nIt was implemented in Unreal Engine. The aim was for players not just to hear the audio, but to feel the world through it."
+    de: "Semester: 1\n\nTeam Größe: 4 Personen \n\nEngine: Unreal Engine (Blueprints) \n\nAsset Packs Benutzt\n\nMein Einstiegsprojekt an der Hochschule Furtwangen. \n\n Hierbei wurden wir ohne Vorkenntnisse in die Game-Entwicklung eingeführt. Wobei uns Agiles Abeiten mit dem Scrum-Framework gelehrt wurde.\n\n Wir haben ein Spiel von der ersten Idee über einen Prototypen bis hin zu einer präsentierbaren Version entwickelt.\n\nIch habe dabei Erfahrung in Teamarbeit, Planung und in der Zusammenarbeit von Design, Spieleentwicklung und Audio gesammelt.",
+    en: "Semester: 1\n\nTeam size: 4 people \n\nEngine: Unreal Engine (Blueprints) \n\nAsset Packs Used\n\nMy entry project at Furtwangen University.\n\nWe were introduced to game development without prior knowledge, while learning agile working with the Scrum framework.\n\nWe developed a game from the first idea to a prototype and finally to a presentable version.\n\nI gained experience in teamwork, planning and collaboration between design, game-development and audio. "
   },
   "Theory 2 Project (HFU)": {
-    de: "In diesem Projekt habe ich mich mit der audio-visuellen Wahrnehmung des Menschen beschäftigt: Wie verarbeiten wir Bild und Ton, und wie lässt sich dieses Wissen nutzen, um immersivere Spielerlebnisse zu gestalten?\n\nDie theoretischen Grundlagen wurden anschließend praktisch angewendet und getestet.",
-    en: "In this project I explored human audio-visual perception: how we process image and sound, and how this knowledge can be used to design more immersive play experiences.\n\nThe theoretical foundations were then applied and tested in practice."
+    de: "Semester: 2\n\nTeam: 3 Personen \n\nEngine: Unreal Engine (Blueprints) \n\nAsset Packs Benutzt\n\nIn diesem Projekt habe ich mich mit der audio-visuellen Wahrnehmung des Menschen beschäftigt: Wie verarbeiten wir Bild und Ton, und wie lässt sich dieses Wissen nutzen, um immersivere Spielerlebnisse zu gestalten?\n\nDie theoretischen Grundlagen wurden anschließend praktisch angewendet und getestet.",
+    en: "Semester: 2\n\nTeam: 3 people \n\nEngine: Unreal Engine (Blueprints) \n\nAsset Packs Used\n\nIn this project I explored human audio-visual perception: how we process image and sound, and how this knowledge can be used to design more immersive play experiences.\n\nThe theoretical foundations were then applied and tested in practice."
   },
-  "Sound Project 1 (HFU)": {
-    de: "Mein erstes Sound-Projekt an der HFU und der Einstieg in immersives Game-Audio. Ich habe die Grundlagen von Sounddesign und der Implementierung in der Unreal Engine kennengelernt.\n\nDas Projekt legte die Basis für meine späteren, komplexeren Audio-Arbeiten.",
-    en: "My first sound project at HFU and my introduction to immersive game audio. I learned the fundamentals of sound design and implementation in Unreal Engine.\n\nThe project laid the foundation for my later, more complex audio work."
-  },
-  "Project 2 (physical game) (HFU)": {
-    de: "Bei diesem Projekt ging es um die Entwicklung eines physischen Spiels. Anders als bei digitalen Spielen musste alles greifbar funktionieren: Regeln, Material, Spielfluss und Balancing.\n\nDurch wiederholtes Testen mit echten Spielenden wurde das Konzept Schritt für Schritt verbessert.",
-    en: "This project was about developing a physical game. Unlike digital games, everything had to work tangibly: rules, materials, game flow and balancing.\n\nThrough repeated playtesting with real players the concept was improved step by step."
+  "Sound 1 Project (HFU)": {
+    de: "Semester: 2\n\nTeam: 2 Personen\n\nEngine: Unreal Engine (Blueprints) \n\nAsset Packs Benutzt\n\nMein erstes Sound-Projekt an der Hochschule Furtwangen und die Einführung in immersives Game-Audio. Ich habe die Grundlagen des Sounddesigns und der Umsetzung in der Unreal Engine kennengelernt.\n\nAls Basis diente das „Theory 2“-Projekt, das ich gemeinsam mit einem ehemaligen Teammitglied durch die Integration von immersivem Sound gezielt auf die atmosphärische Szenerie abgestimmt habe.\n\nDas Projekt legte den Grundstein für meine späteren, komplexeren Audioarbeiten.",
+    en: "Semester: 2\n\nTeam: 2 people \n\nEngine: Unreal Engine (Blueprints) \n\nAsset Packs Used\n\nMy first sound project at Furtwangen University and the introduction to immersive game audio. I learned the basics of sound design and implementation in Unreal Engine.\n\nThe project was based on the \"Theory 2\" project, which I worked on with a former team member, integrating immersive sound to create a more atmospheric scene.\n\nThe project laid the foundation for my later, more complex audio work."
   },
   "Visual 2 Project (HFU)": {
-    de: "Ein Projekt zur visuellen Gestaltung. Die Szene liegt als 3D-Modell vor und lässt sich hier direkt im Browser drehen und von allen Seiten betrachten.\n\nSchwerpunkte waren Komposition, Formensprache und Materialien.",
-    en: "A project on visual design. The scene is available as a 3D model and can be rotated and viewed from all sides right here in the browser.\n\nThe focus was on composition, shape language and materials."
+    de: "Semester: 2\n\nTeam: Einzelarbeit \n\n Software: Blender\n\nEin Projekt zur visuellen Gestaltung. Die Szene liegt als 3D-Modell vor und lässt sich hier direkt im Browser drehen und von allen Seiten betrachten.\n\nDieses Projekt war der erste einstieg in Blender\n\nSchwerpunkte waren Komposition, Formensprache, Materialien und der Allgemeine umgang mit 3D-Modellierung.",
+    en: "Semester: 2\n\nTeam: Solo \n\n Software: Blender \n\nA project on visual design. The scene is available as a 3D model and can be rotated and viewed from all sides directly in the browser.\n\nThis project was my first introduction to Blender.\n\nThe focus was on composition, form language, materials and general handling of 3D modeling."
   },
-  "Project 3 Level (HFU)": {
-    de: "Ein Ausschnitt aus dem Level meines dritten Projekts an der HFU. Zu sehen ist ein Teil der Spielwelt als 3D-Modell, das du frei drehen und erkunden kannst.\n\nBeim Leveldesign habe ich darauf geachtet, Wegführung, Atmosphäre und Spielbarkeit zu verbinden.",
-    en: "A snippet of the level from my third project at HFU. You can see part of the game world as a 3D model that you can freely rotate and explore.\n\nIn the level design I focused on combining guidance, atmosphere and playability."
+  "Project 2 (physical game) (HFU)": {
+    de: "Semester: 2\n\nTeam: 4 Personen \n\nBei diesem Projekt ging es um die Entwicklung eines physischen Spiels. Anders als bei digitalen Spielen musste alles greifbar funktionieren: Regeln, Material, Spielfluss und Balancing.\n\nDurch wiederholtes Testen mit echten Spielenden wurde das Konzept Schritt für Schritt verbessert.",
+    en: "Semester: 2\n\nTeam: 4 people \n\nThis project was about developing a physical game. Unlike digital games, everything had to work tangibly: rules, materials, game flow and balancing.\n\nThrough repeated playtesting with real players the concept was improved step by step."
+  },
+  "Sound 2 Project (HFU)": {
+    de: "Semester: 3\n\nTeam: 2 Personen \n\nEngine: Unreal Engine (Blueprints) \n\nAsset Packs Benutzt\n\nEin fortgeschrittenes Projekt zu immersivem Game-Audio. Im Mittelpunkt stand die Frage, wie Klang einen Raum glaubwürdig macht: Atmosphären, räumliche Positionierung, Reaktion auf das Spielgeschehen und die Mischung der einzelnen Ebenen.\n\nUmgesetzt wurde das Ganze in der Unreal Engine. Ziel war es, dass Spielende den Ton nicht nur hören, sondern die Welt durch ihn fühlen.",
+    en: "Semester: 3\n\nTeam: 2 people \n\nEngine: Unreal Engine (Blueprints) \n\nAsset Packs Used\n\nAn advanced project on immersive game audio. The focus was on how sound makes a space believable: ambiences, spatial positioning, reacting to gameplay and mixing the individual layers.\n\nIt was implemented in Unreal Engine. The aim was for players not just to hear the audio, but to feel the world through it."
+  },
+  "Visual 3 Project (HFU)": {
+    de: "Semester: 3\n\nTeam: Einzelarbeit. \n\n Software: Blender, Krita \n\nEin Projekt zur erweiterung der Visual Design Fähigkeiten und der einstieg in Animationsdesign.\n\nSchwerpunkte waren die 12 Prinzipien der Animation, Bewegung und Zeit, Strukturelles Storytelling und Visuelle Gestaltung.",
+    en: "Semester: 3\n\nTeam: Solo \n\n Software: Blender, Krita \n\nA project to expand visual design skills and an introduction to animation design.\n\nThe focus was on the 12 principles of animation, movement and time, structural storytelling and visual design."
+  },
+  "Project 3 (digital Game) (HFU)": {
+    de: "Semester: 3\n\nTeam Größe: 4 Personen \n\nEngine: Godot Engine (C#) \n\nAssets selbst erstellt\n\nEin Projekt zur Entwicklung eines digitalen Spiels. Ich habe mich auf Sound und die Umsetzung 3D-Assets konzentriert. Wobei Coden auch ein kleinen Teil meiner aufgabe war.\n\nDas Projekt zeigt, wie ich meine Kenntnisse in Game-Design, 3D-Modellierung und Programmierung zusammengebracht habe.",
+    en: "Semester: 3\n\nTeam size: 4 people \n\nEngine: Godot Engine (C#) \n\nAssets self-created\n\nA project on developing a digital game. I focused on sound and the implementation of 3D assets, while coding was also a small part of my task.\n\nThe project shows how I combined my knowledge in game design, 3D modeling and programming."
   }
 };
 const longHtml = p => {
@@ -297,6 +331,19 @@ function buildFilters() {
   });
 }
 
+function buildTimeline() {
+  const timeline = document.getElementById('timeline');
+  if (!timeline) return;
+
+  const sorted = [...projects].sort((a, b) => b.semester - a.semester);
+  timeline.innerHTML = sorted.map(p => `
+    <li>
+      <time>${esc(T().semester(p.semester))}</time>
+      <h3>${esc(T().institution(p.semester))}</h3>
+      <p>${esc(p.title)} — ${esc(p.text[lang])}</p>
+    </li>
+  `).join('');
+}
 function setLang(l) {
   lang = l;
   try { localStorage.setItem('lang', l); } catch (e) { }
@@ -308,7 +355,7 @@ function setLang(l) {
   document.getElementById('theme').setAttribute('aria-label', T().themeLabel);
   document.getElementById('dclose').setAttribute('aria-label', T().close);
   filters.setAttribute('aria-label', T().filter);
-  buildFilters(); render();
+  buildFilters(); render(); buildTimeline();
   if (dlg.open && current) {
     fillInfo(current);
     initGallery(current);

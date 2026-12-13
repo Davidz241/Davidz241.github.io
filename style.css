@@ -1,11 +1,11 @@
 :root {
-    --bg: #eceef1;
-    --surface: #f8f9fa;
-    --ink: #15181d;
-    --muted: #5d6570;
-    --line: #d5d9df;
-    --accent: #3446f0;
-    --accent-ink: #fff;
+    --bg: #f3efe5;
+    --surface: #fbf8f0;
+    --ink: #1b1a17;
+    --muted: #716e64;
+    --line: #d9d2c2;
+    --accent: #ff5c35;
+    --accent-ink: #1b1a17;
     --head: 'Bricolage Grotesque', system-ui, sans-serif;
     --body: 'Inter Tight', system-ui, sans-serif;
     box-sizing: border-box;
@@ -394,8 +394,12 @@ h2 {
 }
 
 .timeline time {
-    color: var(--muted);
-    font-size: 15px
+    display: inline-block;
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: .04em;
+    margin-bottom: 4px;
 }
 
 .timeline h3 {
