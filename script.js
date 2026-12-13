@@ -98,7 +98,7 @@ const projects = [
 const i18n = {
   de: {
     title: "Zinnatullin – Portfolio", nav_projects: "Projekte", nav_about: "Über mich", nav_career: "Projekt timeline", nav_contact: "Kontakt",
-    h1: "",
+    h1: "Games and immersive Media",
     hero_p: "Hey, ich bin David Zinnatullin. Ich bin Student an der Hochschule Furtwangen (HFU) und interessiere mich für Game-Entwicklung und immersives Game-Audio.",
     btn_projects: "Projekte ansehen", btn_contact: "Kontakt aufnehmen", h_projects: "Projekte", h_about: "Über mich", photo: "Ich",
     about_p1: "Ich studiere an der Hochschule Furtwangen (HFU) und entwickle Spiele-Projekte. Mich begeistert, wie Bild und Ton zusammen eine Welt glaubwürdig machen.",
@@ -129,7 +129,7 @@ const i18n = {
   },
   en: {
     title: "Zinnatullin – Portfolio", nav_projects: "Projects", nav_about: "About", nav_career: "Project Timeline", nav_contact: "Contact",
-    h1: "Games and sound you can feel.",
+    h1: "Games and immersive Media",
     hero_p: "Hey, I’m David Zinnatullin. I study at Furtwangen University (HFU) and I’m interested in game development and immersive game audio.",
     btn_projects: "View projects", btn_contact: "Get in touch", h_projects: "Projects", h_about: "About me", photo: "Me",
     about_p1: "I study at Furtwangen University (HFU) and build game projects. I’m fascinated by how visuals and sound together make a world believable.",
