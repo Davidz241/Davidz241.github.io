@@ -464,7 +464,7 @@ h2 {
     box-shadow: 10px 10px 0 var(--accent);
     padding: 56px 40px;
     margin-bottom: 64px;
-    color: var(--bg);
+    color: #f4f6ff;
     background: var(--ink);
 }
 
@@ -480,8 +480,8 @@ h2 {
 
 .contact .btn {
     border-radius: 4px;
-    border-color: var(--bg);
-    color: var(--bg)
+    border-color: currentColor;
+    color: inherit
 }
 
 .contact .btn.primary {
@@ -558,6 +558,65 @@ dialog .media video {
     margin-top: 20px
 }
 
+.downloads {
+    margin-top: 24px
+}
+
+.downloads h4 {
+    margin: 0 0 10px;
+    font-size: 15px
+}
+
+.download-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px
+}
+
+.download-btn {
+    min-height: 68px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface);
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 13px
+}
+
+.download-btn:hover {
+    border-color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+    transform: translateY(-1px)
+}
+
+.download-btn span {
+    font-size: 10px;
+    letter-spacing: .08em;
+    color: var(--muted)
+}
+
+.download-btn small {
+    font-size: 9px;
+    color: var(--muted);
+    text-align: center
+}
+
+.download-btn.unavailable {
+    opacity: .55;
+    cursor: not-allowed
+}
+
+.download-btn.unavailable:hover {
+    transform: none;
+    border-color: var(--line);
+    background: var(--surface)
+}
+
 .dbody {
     padding: 24px 28px 28px
 }
@@ -604,9 +663,12 @@ dialog .media video {
 }
 
 dialog .gallery .gstage img {
-    object-fit: contain;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
     position: absolute;
-    inset: 0
+    inset: 0;
 }
 
 .gnav {
@@ -751,15 +813,11 @@ dialog .gallery .gstage img {
 }
 
 :root[data-design="bento"] body {
-  /* ===== Hintergrundmuster =====
-     Das Muster besteht aus kleinen Punkten in 22px-Abständen.
-     --pattern-size kann direkt geändert werden (z. B. 16px oder 32px).
-     Die letzte Farbe ist die Deckfarbe des gesamten Seitenhintergrunds. */
+  /* Hintergrund ohne gepunktetes Muster. */
   --pattern-size: 22px;
   background:
-    radial-gradient(circle at 10% 10%, rgba(153, 206, 255, .55), transparent 24rem),
-    radial-gradient(circle at 88% 28%, rgba(177, 158, 255, .38), transparent 28rem),
-    radial-gradient(circle, rgba(64, 82, 143, .16) 1px, transparent 1.1px) 0 0 / var(--pattern-size) var(--pattern-size),
+    radial-gradient(circle at 10% 10%, rgba(153, 206, 255, .18), transparent 24rem),
+    radial-gradient(circle at 88% 28%, rgba(177, 158, 255, .14), transparent 28rem),
     var(--bg);
   background-attachment: fixed;
 }
@@ -904,10 +962,11 @@ dialog .gallery .gstage img {
 }
 
 :root[data-design="bento"] .timeline li::before {
-  left: 24px;
-  top: 28px;
-  border: 3px solid var(--bg);
-  box-shadow: 0 0 0 1px var(--accent);
+  display: none;
+}
+
+:root[data-design="bento"] .timeline li {
+  padding-left: 20px;
 }
 
 :root[data-design="bento"] .timeline time {
@@ -931,16 +990,6 @@ dialog .gallery .gstage img {
   backdrop-filter: blur(18px);
 }
 
-:root[data-design="bento"] .dclose,
-:root[data-design="bento"] .gnav {
-  border-radius: 50%;
-}
-
-/* ==========================================================
-   DUNKLER MODUS DER ALTERNATIVE
-   Wenn du die Bento-Farben heller/dunkler machen willst,
-   ändere hier nur --bg, --surface, --ink und --accent.
-========================================================== */
 :root[data-theme="dark"][data-design="bento"] {
   --bg: #17182a;
   --surface: rgba(38, 40, 68, .82);
@@ -949,6 +998,72 @@ dialog .gallery .gstage img {
   --line: rgba(205, 211, 255, .12);
   --accent: #9e96ff;
   --accent-ink: #17182a;
+}
+
+:root[data-theme="dark"][data-design="bento"] body {
+  background: var(--bg);
+}
+
+:root[data-theme="dark"][data-design="bento"] header.nav {
+  border-color: rgba(205, 211, 255, .12);
+  background: rgba(23, 24, 42, .92);
+}
+
+:root[data-theme="dark"][data-design="bento"] .hero p,
+:root[data-theme="dark"][data-design="bento"] .filters button {
+  background: var(--surface);
+}
+
+.video-gallery {
+  width: 100%;
+  height: 100%;
+  background: #000;
+  display: flex;
+  flex-direction: column;
+}
+
+.vstage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+
+.vstage video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.vbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  color: #ddd;
+  font-size: 14px;
+  background: rgba(0, 0, 0, .6);
+}
+
+.vdots {
+  display: flex;
+  gap: 6px;
+}
+
+.vdots button {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: none;
+  border-radius: 1px;
+  background: #777;
+  cursor: pointer;
+}
+
+.vdots button[aria-current="true"] {
+  background: #fff;
 }
 
 @media (max-width:760px) {
@@ -962,6 +1077,38 @@ dialog .gallery .gstage img {
   }
 
   :root[data-design="bento"] .timeline li {
-    padding-left: 46px;
+    padding-left: 20px;
   }
+}
+
+:root[data-theme="dark"][data-design="bento"] dialog {
+  border-color: var(--line);
+  background: rgba(23, 24, 42, .96);
+  color: var(--ink);
+  box-shadow: 0 24px 70px rgba(5, 6, 18, .55);
+}
+
+:root[data-theme="dark"][data-design="bento"] dialog::backdrop {
+  background: rgba(5, 6, 18, .82);
+}
+
+:root[data-theme="dark"][data-design="bento"] .dside,
+:root[data-theme="dark"][data-design="bento"] .vbar,
+:root[data-theme="dark"][data-design="bento"] .gbar {
+  background: rgba(38, 40, 68, .96);
+  border-color: var(--line);
+}
+
+:root[data-theme="dark"][data-design="bento"] .dclose {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+.game-frame {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  background: #000;
 }

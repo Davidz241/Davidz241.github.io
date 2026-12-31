@@ -1,8 +1,8 @@
 /* ===== Projekt-Daten =====
    view bestimmt, was im Overlay links gezeigt wird:
-     view: "video"   -> video: "../videos/xyz.mp4"
-     view: "model"   -> model: "../models/xyz.glb"   (3D-Ansicht, drehbar)
-     view: "images"  -> images: ["../images/a.webp", { src: "../images/b.webp", caption: { de: "…", en: "…" } }]
+     view: "video"   -> video: "videos/xyz.mp4"
+     view: "model"   -> model: "models/xyz.glb"   (3D-Ansicht, drehbar)
+     view: "images"  -> images: ["images/a.webp", { src: "images/b.webp", caption: { de: "…", en: "…" } }]
                         (Vertical Slice / Bildergalerie mit Pfeilen, Punkten und Tastatur)
    Ohne view wird automatisch erkannt: model > video > images > poster.
    poster bleibt immer das Vorschaubild der Kachel. */
@@ -13,7 +13,7 @@ const projects = [
     cat: "Game",
     text: { de: "Mein erstes Projekt in der Unreal Engine, entstanden als Schulprojekt.", en: "My first project in Unreal Engine, created as a school project." },
     tags: { de: ["Unreal Engine", "Schulprojekt"], en: ["Unreal Engine", "School project"] },
-    view: "video", poster: "../images/SchoolProject.webp", gif: "", video: "../videos/Project-david.mp4"
+    view: "video", poster: "images/SchoolProject.webp", gif: "", video: "videos/School Project/Project-david.mp4"
   },
   {
     title: "Entry Project (HFU)",
@@ -21,7 +21,7 @@ const projects = [
     cat: "Game",
     text: { de: "Mein Einstiegsprojekt an der Hochschule Furtwangen (HFU).", en: "My entry project at Furtwangen University (HFU)." },
     tags: { de: ["HFU", "Studium"], en: ["HFU", "Studies"] },
-    view: "video", poster: "../images/image.png", gif: "", video: "../videos/Cat.mp4"
+    view: "video", poster: "images/Entry Project/EntryHaupt.webp", gif: "", video: "videos/Entry Project/EntryVideo.webm"
   },
   {
     title: "Visual 2 Project (HFU)",
@@ -29,17 +29,8 @@ const projects = [
     cat: "Art",
     text: { de: "Projekt zur visuellen Gestaltung (HFU).", en: "Project on visual design (HFU)." },
     tags: { de: ["Kunst", "Design", "3D"], en: ["Art", "Design", "3D"] },
-    view: "model", poster: "../images/Visual2.webp", 
-    model: "../models/KnightFinal.glb",
-    poster: "../images/Knight_blender_1_HI.webp"
-  },
-  {
-    title: "Theory 2 Project (HFU)",
-    semester: 2,
-    cat: "Game",
-    text: { de: "Projekt immersiver physiologischer Wahrnehmung (HFU).", en: "Project on immersive physiological perception (HFU)." },
-    tags: { de: ["HFU", "Studium", "Game"], en: ["HFU", "Studies", "Game"] },
-    view: "video", poster: "../images/Theory2.webp", gif: "", video: "../videos/Cat.mp4"
+    view: "model", poster: "images/Knight_blender_1_HI.webp",
+    model: "models/KnightFinal.glb"
   },
   {
     title: "Sound 1 Project (HFU)",
@@ -47,7 +38,7 @@ const projects = [
     cat: "Audio",
     text: { de: "Einfaches Projekt immersiver Audio-Visualer Wahrnehmung (HFU).", en: "Simple project on immersive audio-visual perception (HFU)." },
     tags: { de: ["Sounddesign", "Unreal Engine"], en: ["Sound design", "Unreal Engine"] },
-    view: "video", poster: "../images/Sound1.webp", gif: "", video: "../videos/Cat.mp4"
+    view: "video", poster: "images/Sound 1/Sound 1.webp", gif: "", video: "videos/Sound 1/Sound 1.webm"
   },
   {
     title: "Project 2 (physical game) (HFU)",
@@ -55,13 +46,13 @@ const projects = [
     cat: "Game",
     text: { de: "Projekt der erstellung eines physischen spiels (HFU).", en: "Project for creating a physical game (HFU)." },
     tags: { de: ["HFU", "Studium", "Game"], en: ["HFU", "Studies", "Game"] },
-    view: "images", images: 
-    ["../images/Project_2/Project_2_1.webp",
-      "../images/Project_2/Project_2_2.webp",
-      "../images/Project_2/Project_2_3.webp",
-      "../images/Project_2/Project_2_4.webp",
-      "../images/Project_2/Project_2_5.webp"],
-      poster: "../images/Project_2/Project_2_1.webp"
+    view: "images", images:
+    ["images/Project_2/Project_2_1.webp",
+      "images/Project_2/Project_2_2.webp",
+      "images/Project_2/Project_2_3.webp",
+      "images/Project_2/Project_2_4.webp",
+      "images/Project_2/Project_2_5.webp"],
+      poster: "images/Project_2/Project_2_1.webp"
   },
   {
     title: "Sound 2 Project (HFU)",
@@ -69,17 +60,32 @@ const projects = [
     cat: "Audio",
     text: { de: "Fortgeschrittenes Projekt in immersivem Game-Audio.", en: "Advanced project in immersive game audio." },
     tags: { de: ["Sounddesign", "Unreal Engine"], en: ["Sound design", "Unreal Engine"] },
-    view: "video", poster: "../images/Sound2.1.webp", gif: "", video: "../videos/Cat.mp4"
+    view: "images",
+    poster: "images/Sound 2/Sound2.1.webp",
+    gif: "",
+    images: [
+      "images/Sound 2/Sound2.0.webp",
+      "images/Sound 2/Sound2.1.webp"
+    ]
   },
-    {
+  {
     title: "Visual 3 Project (HFU)",
     semester: 3,
     cat: "Art",
     text: { de: "Projekt zur visuellen Gestaltung von Animationen (HFU).", en: "Project on visual design of animations (HFU)." },
     tags: { de: ["Kunst", "Design", "3D"], en: ["Art", "Design", "3D"] },
-    view: "model", poster: "../images/Visual2.webp", 
-    model: "../models/KnightFinal.glb",
-    poster: "../images/Knight_blender_1_HI.webp"
+    view: "video", gif: "",
+    poster: "images/Visual 3/bob.png",
+    videos: [
+      "videos/Visual 3/AnticipationAnimation.webm",
+      "videos/Visual 3/BallWithEmotion.webm",
+      "videos/Visual 3/BouncingBall.webm",
+      "videos/Visual 3/FaceAnimation3D.webm",
+      "videos/Visual 3/SecondaryAction.webm",
+      "videos/Visual 3/SquashStretch.webm",
+      "videos/Visual 3/WalkCycle2D.webm",
+      "videos/Visual 3/WalkCycle3D.webm"
+    ]
   },
   {
     title: "Project 3 (digital Game) (HFU)",
@@ -87,8 +93,14 @@ const projects = [
     cat: "Game",
     text: { de: "Projekt die Entwicklung eines digitalen Spiels (HFU).", en: "Project on developing a digital game (HFU)." },
     tags: { de: ["Kunst", "Design", "3D" , "Game"], en: ["Art", "Design", "3D", "Game"] },
-    view: "model", poster: "../images/Visual2.webp", 
-    model: "../models/Map 1.glb"
+    view: "web",
+    poster: "games/Project%203/Game.png",
+    web: "games/Project%203/Game.html",
+    downloads: {
+      windows: "games/Project3-Windows.zip",
+      mac: null,
+      linux: "games/Project3-Linux.zip"
+    }
   }
 ];
 
@@ -235,8 +247,8 @@ const longText = {
     en: "Semester: 3\n\nTeam: Solo \n\n Software: Blender, Krita \n\nA project to expand visual design skills and an introduction to animation design.\n\nThe focus was on the 12 principles of animation, movement and time, structural storytelling and visual design."
   },
   "Project 3 (digital Game) (HFU)": {
-    de: "Semester: 3\n\nTeam Größe: 4 Personen \n\nEngine: Godot Engine (C#) \n\nAssets selbst erstellt\n\nEin Projekt zur Entwicklung eines digitalen Spiels. Ich habe mich auf Sound und die Umsetzung 3D-Assets konzentriert. Wobei Coden auch ein kleinen Teil meiner aufgabe war.\n\nDas Projekt zeigt, wie ich meine Kenntnisse in Game-Design, 3D-Modellierung und Programmierung zusammengebracht habe.",
-    en: "Semester: 3\n\nTeam size: 4 people \n\nEngine: Godot Engine (C#) \n\nAssets self-created\n\nA project on developing a digital game. I focused on sound and the implementation of 3D assets, while coding was also a small part of my task.\n\nThe project shows how I combined my knowledge in game design, 3D modeling and programming."
+    de: "Semester: 3\n\nTeam Größe: 4 Personen \n\nEngine: Godot Engine (C#) \n\nAssets selbst erstellt\n\nDer Web Build funktioniert nicht richtig, da C# und FMOD Nicht kompatibel mit WEB sind.\n\nEin Projekt zur Entwicklung eines digitalen Spiels. Ich habe mich auf Sound und die Umsetzung 3D-Assets konzentriert. Wobei Coden auch ein kleinen Teil meiner aufgabe war.\n\nDas Projekt zeigt, wie ich meine Kenntnisse in Game-Design, 3D-Modellierung und Programmierung zusammengebracht habe.",
+    en: "Semester: 3\n\nTeam size: 4 people \n\nEngine: Godot Engine (C#) \n\nAssets self-created\n\nThe web build is not working correctly, as C# and FMOD are not compatible with the web platform.\n\nA project on developing a digital game. I focused on sound and the implementation of 3D assets, while coding was also a small part of my task.\n\nThe project shows how I combined my knowledge in game design, 3D modeling and programming."
   }
 };
 const longHtml = p => {
@@ -248,14 +260,38 @@ function fillInfo(p) {
   document.getElementById('dtext').textContent = p.text[lang];
   document.getElementById('dlong').innerHTML = longHtml(p);
   document.getElementById('dtags').innerHTML = p.tags[lang].map(t => `<span>${esc(t)}</span>`).join('');
+
+  const downloads = document.getElementById('ddownloads');
+  if (!downloads) return;
+
+  if (!p.downloads) {
+    downloads.innerHTML = '';
+    return;
+  }
+
+  const downloadLabel = lang === 'de' ? 'Spiel herunterladen' : 'Download game';
+  const unavailableLabel = lang === 'de' ? 'Noch nicht verfügbar' : 'Not available yet';
+  const platforms = [
+    { key: 'windows', name: 'Windows', icon: 'WIN' },
+    { key: 'mac', name: 'macOS', icon: 'MAC' },
+    { key: 'linux', name: 'Linux', icon: 'LNX' }
+  ];
+
+  downloads.innerHTML = `<h4>${esc(downloadLabel)}</h4><div class="download-grid">${platforms.map(platform => {
+    const file = p.downloads[platform.key];
+    return file
+      ? `<a class="download-btn" href="${esc(file)}" download><span>${esc(platform.icon)}</span><b>${esc(platform.name)}</b></a>`
+      : `<button class="download-btn unavailable" type="button" disabled><span>${esc(platform.icon)}</span><b>${esc(platform.name)}</b><small>${esc(unavailableLabel)}</small></button>`;
+  }).join('')}</div>`;
 }
 
 /* ===== Overlay-Medium: 3D / Video / Bildergalerie ===== */
 let galleryStep = null;
 function pickView(p) {
-  const v = p.view || (p.model ? 'model' : p.video ? 'video' : p.images?.length ? 'images' : 'poster');
+  const v = p.view || (p.web ? 'web' : p.model ? 'model' : p.video || p.videos?.length ? 'video' : p.images?.length ? 'images' : 'poster');
+  if (v === 'web' && !p.web) return 'poster';
   if (v === 'model' && !p.model) return 'poster';
-  if (v === 'video' && !p.video) return 'poster';
+  if (v === 'video' && !p.video && !p.videos?.length) return 'poster';
   if (v === 'images' && !p.images?.length) return 'poster';
   return v;
 }
@@ -266,6 +302,11 @@ function mediaHtml(p) {
          camera-controls auto-rotate touch-action="pan-y" shadow-intensity="1"
          environment-image="neutral"></model-viewer>`;
     case 'video':
+      if (p.videos?.length) {
+        return `<div class="video-gallery"><div class="vstage"><video controls autoplay muted loop playsinline></video>
+          ${p.videos.length > 1 ? `<button class="gnav prev" type="button" aria-label="‹">‹</button><button class="gnav next" type="button" aria-label="›">›</button>` : ''}
+        </div><div class="vbar"><span class="vcap"></span><div class="vdots">${p.videos.map((_, i) => `<button type="button" aria-label="${i + 1}"></button>`).join('')}</div></div></div>`;
+      }
       return `<video src="${esc(p.video)}" poster="${esc(p.poster)}" controls autoplay muted loop playsinline></video>`;
     case 'images':
       return `<div class="gallery"><div class="gstage"><img class="gimg" alt="">
@@ -274,6 +315,8 @@ function mediaHtml(p) {
         <div class="gbar"><span class="gcap"></span>
           <div class="gdots">${p.images.length > 1 ? p.images.map((_, i) => `<button type="button" aria-label="${i + 1}"></button>`).join('') : ''}</div>
         </div></div>`;
+    case 'web':
+      return `<iframe class="game-frame" src="${esc(p.web)}" title="${esc(p.title)}" allow="fullscreen; autoplay; gamepad; pointer-lock" allowfullscreen tabindex="0" loading="eager"></iframe>`;
     default:
       return p.poster || p.gif ? `<img src="${esc(p.gif || p.poster)}" alt="">` : `<div class="ph">${icon}</div>`;
   }
@@ -303,6 +346,29 @@ function initGallery(p) {
   galleryStep = d => items.length > 1 && show(i + d);
   show(0);
 }
+function initVideos(p) {
+  const g = dmedia.querySelector('.video-gallery');
+  if (!g || !p.videos?.length) return;
+  const video = g.querySelector('video');
+  const dots = [...g.querySelectorAll('.vdots button')];
+  const cap = g.querySelector('.vcap');
+  let i = 0;
+  const show = n => {
+    i = (n + p.videos.length) % p.videos.length;
+    video.pause();
+    video.src = p.videos[i];
+    video.poster = p.poster || '';
+    video.load();
+    video.play().catch(() => {});
+    cap.textContent = `${i + 1} / ${p.videos.length}`;
+    dots.forEach((d, k) => d.setAttribute('aria-current', k === i));
+  };
+  dots.forEach((d, k) => d.onclick = () => show(k));
+  g.querySelector('.prev')?.addEventListener('click', () => show(i - 1));
+  g.querySelector('.next')?.addEventListener('click', () => show(i + 1));
+  galleryStep = d => p.videos.length > 1 && show(i + d);
+  show(0);
+}
 dlg.addEventListener('keydown', e => {
   if (!galleryStep) return;
   if (e.key === 'ArrowLeft') galleryStep(-1);
@@ -312,8 +378,22 @@ function openProject(p) {
   current = p;
   dmedia.innerHTML = mediaHtml(p);
   initGallery(p);
+  initVideos(p);
   fillInfo(p);
   dlg.showModal();
+
+  const gameFrame = dmedia.querySelector('.game-frame');
+  if (gameFrame) {
+    gameFrame.addEventListener('load', () => {
+      gameFrame.focus();
+    });
+    gameFrame.addEventListener('pointerdown', () => {
+      gameFrame.focus();
+      try {
+        gameFrame.contentDocument?.getElementById('canvas')?.focus();
+      } catch (_) {}
+    });
+  }
 }
 function closeDlg() { dlg.close(); }
 document.getElementById('dclose').onclick = closeDlg;
