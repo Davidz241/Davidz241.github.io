@@ -111,7 +111,7 @@ body {
 
 		<script src="Game.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"Game","experimentalVK":false,"fileSizes":{"Game.pck":170050236,"Game.wasm":37902138},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"Game","experimentalVK":false,"fileSizes":{"Game.pck":89162324,"Game.wasm":37902138},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
@@ -214,30 +214,6 @@ const engine = new Engine(GODOT_CONFIG);
 		}, displayFailureNotice);
 	}
 }());
-		</script>
-		<script>
-const canvas = document.getElementById('canvas');
-
-window.addEventListener('load', () => {
-	canvas.focus();
-	window.focus();
-});
-
-canvas.addEventListener('click', () => {
-	canvas.focus();
-	window.focus();
-});
-
-canvas.addEventListener('pointerdown', () => {
-	canvas.focus();
-	if (document.pointerLockElement !== canvas && canvas.requestPointerLock) {
-		canvas.requestPointerLock();
-	}
-});
-
-canvas.addEventListener('wheel', (event) => {
-	event.preventDefault();
-}, { passive: false });
 		</script>
 	</body>
 </html>
