@@ -21,7 +21,7 @@ const projects = [
     cat: "Game",
     text: { de: "Mein Einstiegsprojekt an der Hochschule Furtwangen (HFU).", en: "My entry project at Furtwangen University (HFU)." },
     tags: { de: ["HFU", "Studium"], en: ["HFU", "Studies"] },
-    view: "video", poster: "images/Entry Project/EntryHaupt.webp", gif: "", video: "videos/Entry Project/EntryVideo.webm"
+    view: "video", poster: "images/Entry Project/EntryHaupt.webp", gif: "", video: "videos/Entry Project/Entryvideo.webm"
   },
   {
     title: "Visual 2 Project (HFU)",
